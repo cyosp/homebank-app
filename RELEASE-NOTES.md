@@ -1,5 +1,8 @@
 Release notes
 -------------
+##### 1.3.0 (2026-12-18)
+ * Add iOS native application behavior on home screen
+
 ##### 1.2.0 (2026-11-12)
  * Add time zone support to Docker image
 
